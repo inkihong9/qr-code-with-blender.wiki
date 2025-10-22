@@ -1,0 +1,1 @@
+how well does this compare to confluence? obviously this would be much simpler, but i need something free

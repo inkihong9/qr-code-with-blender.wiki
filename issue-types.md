@@ -1,10 +1,16 @@
 * feature
-  * FEATURE - 1 phrase summary
+  * summary: FEATURE - 1 phrase summary
+  * branch name: feature-<issue-number>
 * task
-  * TASK - 1 phrase summary
+  * summary: TASK - 1 phrase summary
+  * branch name: task-<issue-number>
+    * if the task is to cleanup code, then branch name should be task-<issue-number>-<date-executed>
 * bug
-  * BUG - 1 phrase summary
+  * summary: BUG - 1 phrase summary
+  * branch name: bug-<issue-number>
 * spike
-  * SPIKE - 1 phrase summary
+  * summary: SPIKE - 1 phrase summary
+  * branch name: spike-<issue-number>
 * test
-  * TEST - 1 phrase summary
+  * summary: TEST - 1 phrase summary
+  * branch name: test-<issue-number>
